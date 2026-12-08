@@ -22,6 +22,8 @@ x-gluetun: &gluetun
     # HTTP CONNECT proxy: tunnels HTTPS and wss://
     HTTPPROXY: "on"
     HTTPPROXY_LOG: "on"
+    DOT: off
+    DNS_ADDRESS: 162.252.172.57
   restart: unless-stopped
   # Docker has no age-based log retention; cap by size so the proxy log stays
   # bounded (50 MB per container).
